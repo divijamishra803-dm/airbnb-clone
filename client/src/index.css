@@ -1,0 +1,23 @@
+:root {
+  --teal: #0F3D3E;
+  --ivory: #FAF3EA;
+  --coral: #E8553D;
+  --sand: #F5E6D3;
+  --ink: #1F2A2E;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Fraunces', serif;
+  margin: 0;
+}
+
+a { color: inherit; }
